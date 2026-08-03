@@ -1,0 +1,17 @@
+.env
+.venv/
+.agents/
+__pycache__/
+*.py[cod]
+*.sqlite
+*.sqlite3
+resume_rag.db
+.chroma/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.idea/
+.idea/workspace.xml
+frontend/node_modules/
+frontend/dist/
+frontend/.vite-cache/
